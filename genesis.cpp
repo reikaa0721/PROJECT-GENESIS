@@ -215,9 +215,11 @@ void finish(){
  }}
  cairo_surface_mark_dirty(film);
 }
+#include "sea.h"
+#include "coast.h"
 void render(){
  box(0,0,1920,1080);F(0x01030a);save();box(0,105,1920,870);cairo_clip(c);
- core();
+ if(t<18||t>=96)coast();else abyss();
  pop();finish();
 }
 int main(int argc,char**argv){

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>衔日 · SUNBEARER — Project Genesis</title>
+<meta name="theme-color" content="#071718">
+<meta name="description" content="那一夜，一头鲸接住了落日。观看《衔日》完整动画短片，翻阅影像手记，对照同一镜头的两次渲染。">
+<meta property="og:title" content="衔日 · SUNBEARER">
+<meta property="og:description" content="那一夜，一头鲸接住了落日。">
+<meta property="og:image" content="poster.jpg">
+<link rel="icon" href="seal.svg" type="image/svg+xml">
+<link rel="preload" href="type/Brush.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="type/Song.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="film.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h20m-8-8 8 8-8 8"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z" stroke="none" fill="currentColor"/></symbol>
+</svg>
+<main>
+<section id="top" class="hero" aria-label="影片">
+  <img class="poster" src="poster.jpg" alt="" fetchpriority="high">
+  <header>
+    <a class="brand" href="#top"><img src="seal.svg" alt="">PROJECT GENESIS</a>
+    <nav aria-label="导览">
+      <a href="#notes">影像手记</a>
+      <a href="#takes">版本对照</a>
+      <a href="https://github.com/reikaa0721/PROJECT-GENESIS" class="external">源代码<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </nav>
+  </header>
+  <div class="title">
+    <h1>衔日<span lang="en">SUNBEARER</span></h1>
+    <p>那一夜，一头鲸接住了落日。</p>
+    <a class="watch" href="film.mp4" data-start="0">
+      <span class="circle"><svg aria-hidden="true"><use href="#play"/></svg></span>
+      观看正片 <span class="runtime">02:04</span>
+    </a>
+  </div>
+  <div class="hero-foot">
+    <a href="#notes"><svg aria-hidden="true"><use href="#arrow"/></svg>向下探索</a>
+    <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-5a9 9 0 1 1 18 0v5"/><path d="M3 13h4v8H5q-2 0-2-2ZM21 13h-4v8h2q2 0 2-2Z"/></svg>建议佩戴耳机</span>
+  </div>
+</section>
+<section id="notes" class="notes">
+  <div class="inner">
+    <div class="chapter">壹 <span lang="en">FRAME NOTES</span></div>
+    <h2>影像手记</h2>
+    <div class="atlas">
+      <a class="frame" id="frame" data-start="6" href="film.mp4#t=6" aria-label="从所选镜头开始播放">
+        <img src="still1.jpg" loading="lazy" alt="第一幕，夕阳与海面" width="1920" height="1080">
+        <img src="still2.jpg" loading="lazy" alt="第二幕，鲸的眼睛" width="1920" height="1080" hidden>
+        <img src="still3.jpg" loading="lazy" alt="第三幕，鲸跃出海面" width="1920" height="1080" hidden>
+        <span><svg aria-hidden="true"><use href="#play"/></svg>从此处播放</span>
+      </a>
+      <div class="entries" role="group" aria-label="切换剧照">
+        <button type="button" data-time="6" aria-pressed="true" aria-controls="frame">
+          <span>落日</span><time datetime="PT6S">00:06</time>
+          <small>海面是第一道门。太阳落下去，镜头也跟着入水。</small>
+        </button>
+        <button type="button" data-time="51" aria-pressed="false" aria-controls="frame">
+          <span>相望</span><time datetime="PT51S">00:51</time>
+          <small>移近鲸的眼睛。整片海里最亮的东西，变成瞳孔里的一点光。</small>
+        </button>
+        <button type="button" data-time="100" aria-pressed="false" aria-controls="frame">
+          <span>破海</span><time datetime="PT100S">01:40</time>
+          <small>鲸跃出海面时，时间慢了下来。那是夜晚最后一次屏住呼吸。</small>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="takes" class="takes">
+  <div class="inner">
+    <div class="chapter">贰 <span lang="en">TWO TAKES</span></div>
+    <h2>版本对照</h2>
+    <p>初版里，鲸早了一秒接住落日，太阳显得轻飘飘的。修订版把相遇放到第 66 秒的重拍上。鲸首微微下沉，一圈波纹从接触处向外荡开。</p>
+    <div class="labels"><span><b>01</b> 初版</span><span><b>02</b> 修订版</span></div>
+    <div class="comparison">
+      <video src="compare.mp4" poster="compare.jpg" playsinline controls preload="none" aria-label="初版与修订版同步对照"></video>
+      <button id="compare" aria-label="播放对照视频" type="button" hidden><span class="circle"><svg aria-hidden="true"><use href="#play"/></svg></span></button>
+    </div>
+    <a href="compare.mp4" class="external raw">单独打开对照视频<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</section>
+</main>
+<footer>
+  <a class="brand" href="#top"><img src="seal.svg" alt="">PROJECT GENESIS</a>
+  <a href="film.mp4" download="Sunbearer.mp4">下载正片 <span>1080p</span></a>
+  <a href="https://github.com/reikaa0721/PROJECT-GENESIS" class="external">制作工程<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  <a href="#top" aria-label="回到顶部" class="up"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</footer>
+<dialog id="viewer" aria-label="衔日，完整正片">
+  <div class="tools"><span>衔日 <b lang="en">SUNBEARER</b></span>
+    <form method="dialog"><button autofocus aria-label="关闭播放器"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2 22 22M2 22 22 2"/></svg></button></form>
+  </div>
+  <video preload="none" controls playsinline src="film.mp4" poster="poster.jpg" aria-label="衔日"></video>
+  <a href="film.mp4" class="external raw">单独打开正片<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
+</body>
+</html>
